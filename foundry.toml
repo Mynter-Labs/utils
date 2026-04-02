@@ -1,0 +1,17 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+via-ir = true
+optimizer = true
+optimizer-runs = 42069
+
+remappings = [
+  "@/=src/",
+  "solady/=lib/solady/src/"
+]
+
+[lint]
+exclude_lints = ["erc20-unchecked-transfer","asm-keccak256", "mixed-case-function", "unused-import", "screaming-snake-case-const", "unused-param", "mixed-case-variable", "unaliased-plain-import", "unsafe-typecast", "named-struct-fields"]
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
